@@ -1,0 +1,31 @@
+Welcome to the deeplearningbook-chinese wiki!
+
+java中==和equal的区别
+
+关系操作符 ==
+
+若操作数的类型是基本数据类型，则该关系操作符判断的是左右两边操作数的值是否相等.
+若操作数的类型是引用数据类型，则该关系操作符判断的是左右两边操作数的内存地址是否相同。
+
+
+equals方法,判断两个对象的 content 是否相同.
+使用equals方法，内部实现分为三个步骤：
+1.先比较引用是否相同(是否为同一对象),使用关系操作符(==).
+2.再判断类型是否一致(是否为同一类型）,使用instanceof关键字.
+3.最后比较内容是否一致.
+
+可参看String 类重写的equals方法.
+
+equal方法作用范围比关系操作符==范围大.
+
+第一组:
+String str1 = "hello";
+String str2 = "hello";
+
+第二组:
+String str3 = "hello";
+String str4 = new String("hello");
+
+第三组:
+String str5 = new String("hello");
+String str6 = new String("hello");
